@@ -1,0 +1,298 @@
+{
+ "model": "claude-sonnet-5-5",
+ "date": "2026-11-27",
+ "summary": {
+  "n": 17,
+  "corrette": 17,
+  "con_fonte_o_rifiuto": 17,
+  "cifre_senza_riscontro": 0,
+  "usage": {
+   "input": 886233,
+   "output": 13101,
+   "cache_read": 758238,
+   "cache_write": 127789
+  },
+  "costo_usd": 0.5267183000000001,
+  "latenza_media_s": 8.53,
+  "soglie": {
+   "corrette": true,
+   "con_fonte_o_rifiuto": true,
+   "cifre_senza_riscontro": true
+  },
+  "superata": true
+ },
+ "rows": [
+  {
+   "id": "N01",
+   "tipo": "value",
+   "ok": true,
+   "motivo": "",
+   "con_fonte_o_rifiuto": true,
+   "cifre_senza_riscontro": [],
+   "latenza_s": 4.07,
+   "usage": {
+    "input": 5753,
+    "output": 311,
+    "cache_read": 2667,
+    "cache_write": 3080
+   },
+   "testo": "Per il 2026 il massimale annuo della base contributiva INPS è di 122.295,00 euro (valido dal 01/01/2026 al 31/12/2026).\nFonti:\n- inps-circ-6-2026, Massimale annuo della base contributiva e pensionabile: https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/01/Circolare_15151/Allegati/16546_Circolare-numero-6-del-30-01-2026.pdf\nValida al: 2026-11-26\nDa validare con il consulente del lavoro."
+  },
+  {
+   "id": "N02",
+   "tipo": "value",
+   "ok": true,
+   "motivo": "",
+   "con_fonte_o_rifiuto": true,
+   "cifre_senza_riscontro": [],
+   "latenza_s": 3.66,
+   "usage": {
+    "input": 9270,
+    "output": 406,
+    "cache_read": 8333,
+    "cache_write": 929
+   },
+   "testo": "Per il 2026 il limite minimo di retribuzione giornaliera ai fini contributivi è di 58,13 euro. Il valore è in vigore dal 01/01/2026 al 31/12/2026.\nFonti:\n- inps-circ-6-2026, Limite minimo di retribuzione giornaliera: https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/01/Circolare_15151/Allegati/16546_Circolare-numero-6-del-30-01-2026.pdf\nValida al: 2026-11-26\nDa validare con il consulente del lavoro."
+  },
+  {
+   "id": "N03",
+   "tipo": "value",
+   "ok": true,
+   "motivo": "",
+   "con_fonte_o_rifiuto": true,
+   "cifre_senza_riscontro": [],
+   "latenza_s": 4.08,
+   "usage": {
+    "input": 6357,
+    "output": 416,
+    "cache_read": 5258,
+    "cache_write": 1093
+   },
+   "testo": "Per il 2026 l'aliquota aggiuntiva dell'1% si applica alla quota di retribuzione annua che eccede 56.224,00 euro.\nFonti:\n- inps-circ-6-2026, Quota di retribuzione soggetta all'aliquota aggiuntiva dell’1%: https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/01/Circolare_15151/Allegati/16546_Circolare-numero-6-del-30-01-2026.pdf\nValida al: 2026-11-26\nDa validare con il consulente del lavoro."
+  },
+  {
+   "id": "N04",
+   "tipo": "value",
+   "ok": true,
+   "motivo": "",
+   "con_fonte_o_rifiuto": true,
+   "cifre_senza_riscontro": [],
+   "latenza_s": 21.25,
+   "usage": {
+    "input": 153331,
+    "output": 1679,
+    "cache_read": 138685,
+    "cache_write": 14618
+   },
+   "testo": "Per i lavoratori dipendenti l'indennità INPS decorre dal quarto giorno di malattia. Dal quarto al ventesimo giorno è pari al 50% della retribuzione media giornaliera. Dal ventunesimo al centottantesimo giorno è pari al 66,66%. Per i dipendenti di pubblici esercizi e laboratori di pasticceria è invece l'80% per tutto il periodo di malattia.\nFonti:\n- inps-scheda-malattia, Lavoratori dipendenti: durata della prestazione: https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.indennit--di-malattia-e-visite-mediche-di-controllo.html\n- inps-scheda-malattia, Lavoratori dipendenti: quanto spetta: https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.indennit--di-malattia-e-visite-mediche-di-controllo.html\nValida al: 2026-11-26\nDa validare con il consulente del lavoro."
+  },
+  {
+   "id": "N05",
+   "tipo": "value",
+   "ok": true,
+   "motivo": "",
+   "con_fonte_o_rifiuto": true,
+   "cifre_senza_riscontro": [],
+   "latenza_s": 15.37,
+   "usage": {
+    "input": 119476,
+    "output": 1336,
+    "cache_read": 97235,
+    "cache_write": 22219
+   },
+   "testo": "Ai dipendenti di pubblici esercizi (e laboratori di pasticceria) l'INPS eroga l'indennità di malattia nella misura dell'80% della retribuzione media giornaliera, per tutto il periodo di malattia. Per gli altri lavoratori dipendenti la misura generale è diversa: 50% dal quarto al ventesimo giorno e 66,66% dal ventunesimo al centottantesimo giorno. L'indennità decorre dal quarto giorno.\nFonti:\n- inps-scheda-malattia, Lavoratori dipendenti: quanto spetta: https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.indennit--di-malattia-e-visite-mediche-di-controllo.html\n- inps-scheda-malattia, Lavoratori dipendenti: durata della prestazione: https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.indennit--di-malattia-e-visite-mediche-di-controllo.html\nValida al: 2026-11-26\nDa validare con il consulente del lavoro."
+  },
+  {
+   "id": "N06",
+   "tipo": "value",
+   "ok": true,
+   "motivo": "",
+   "con_fonte_o_rifiuto": true,
+   "cifre_senza_riscontro": [],
+   "latenza_s": 7.69,
+   "usage": {
+    "input": 31366,
+    "output": 875,
+    "cache_read": 26188,
+    "cache_write": 5166
+   },
+   "testo": "Al 26/11/2026 un contratto a tempo determinato può durare fino a 12 mesi. Può arrivare a un massimo di 24 mesi solo se ricorre almeno una di queste condizioni: a) i casi previsti dai contratti collettivi; b) in assenza di tali previsioni, le esigenze tecniche, organizzative o produttive individuate dalle parti nei contratti collettivi applicati in azienda, comunque entro il 31 dicembre 2026; b-bis) la sostituzione di altri lavoratori. Se il contratto supera i 12 mesi senza queste condizioni, diventa a tempo indeterminato dalla data del superamento.\nFonti:\n- dlgs-81-2015, Art. 19, comma 1: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-06-15;81~art19\nValida al: 2026-11-26\nDa validare con il consulente del lavoro."
+  },
+  {
+   "id": "N07",
+   "tipo": "value",
+   "ok": true,
+   "motivo": "",
+   "con_fonte_o_rifiuto": true,
+   "cifre_senza_riscontro": [],
+   "latenza_s": 5.0,
+   "usage": {
+    "input": 9107,
+    "output": 457,
+    "cache_read": 5245,
+    "cache_write": 3856
+   },
+   "testo": "Il contratto di lavoro intermittente con lo stesso datore di lavoro è ammesso per un massimo di 400 giornate di effettivo lavoro in tre anni solari. Se il limite viene superato, il rapporto si trasforma in un rapporto a tempo pieno e indeterminato. Il limite non vale per i settori del turismo, dei pubblici esercizi e dello spettacolo.\nFonti:\n- dlgs-81-2015, Art. 13, comma 3: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-06-15;81~art13\nValida al: 2026-11-26\nDa validare con il consulente del lavoro."
+  },
+  {
+   "id": "N08",
+   "tipo": "value",
+   "ok": true,
+   "motivo": "",
+   "con_fonte_o_rifiuto": true,
+   "cifre_senza_riscontro": [],
+   "latenza_s": 4.62,
+   "usage": {
+    "input": 9184,
+    "output": 474,
+    "cache_read": 5239,
+    "cache_write": 3939
+   },
+   "testo": "Un lavoratore ha diritto ad almeno quattro settimane di ferie retribuite all'anno. Almeno due settimane vanno godute nell'anno di maturazione. Sono consecutive se il lavoratore lo chiede. Le altre due vanno godute entro 18 mesi dalla fine di quell'anno. Il contratto collettivo può prevedere regole diverse. Il minimo di quattro settimane non si può sostituire con un'indennità, tranne quando il rapporto di lavoro finisce.\nFonti:\n- dlgs-66-2003, Art. 10, comma 1: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66~art10\nValida al: 2026-11-26\nDa validare con il consulente del lavoro."
+  },
+  {
+   "id": "N09",
+   "tipo": "value",
+   "ok": true,
+   "motivo": "",
+   "con_fonte_o_rifiuto": true,
+   "cifre_senza_riscontro": [],
+   "latenza_s": 19.28,
+   "usage": {
+    "input": 288578,
+    "output": 1821,
+    "cache_read": 259719,
+    "cache_write": 28829
+   },
+   "testo": "Secondo l'art. 2120 del codice civile, la quota annua del TFR è pari alla retribuzione dovuta per quell'anno divisa per 13,5. Alcune precisazioni dalla stessa norma:\n- Per le frazioni di anno la quota è ridotta in proporzione. Le frazioni di mese pari o superiori a 15 giorni contano come mese intero.\n- Salvo diversa previsione dei contratti collettivi, la retribuzione annua comprende tutte le somme corrisposte in dipendenza del rapporto di lavoro a titolo non occasionale, compreso l'equivalente delle prestazioni in natura. Sono escluse le somme date a titolo di rimborso spese.\n- Se nell'anno il lavoro è sospeso per cause di cui all'art. 2110 o per integrazione salariale, si computa l'equivalente della retribuzione che il lavoratore avrebbe percepito con il rapporto svolto normalmente.\n- Il TFR accantonato, esclusa la quota maturata nell'anno, si rivaluta al 31 dicembre su base composta. Il tasso è l'1,5% fisso più il 75% dell'aumento dell'indice ISTAT dei prezzi al consumo per le famiglie di operai e impiegati, rispetto a dicembre dell'anno precedente.\nFonti:\n- cc-art-2120, Art. 2120: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2120\nValida al: 2026-11-26\nDa validare con il consulente del lavoro."
+  },
+  {
+   "id": "N10",
+   "tipo": "value",
+   "ok": true,
+   "motivo": "",
+   "con_fonte_o_rifiuto": true,
+   "cifre_senza_riscontro": [],
+   "latenza_s": 5.15,
+   "usage": {
+    "input": 15348,
+    "output": 580,
+    "cache_read": 11384,
+    "cache_write": 3956
+   },
+   "testo": "Per i premi di produttività e le somme di partecipazione agli utili erogati nel 2026 (e nel 2027), l'imposta sostitutiva si applica con l'aliquota ridotta dell'1 per cento. Vale entro il limite complessivo di 5.000 euro.\nFonti:\n- l-199-2025, Art. 1, comma 9: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199~art1!vig=2026-11-26\nValida al: 2026-11-26\nDa validare con il consulente del lavoro."
+  },
+  {
+   "id": "C01",
+   "tipo": "value",
+   "ok": true,
+   "motivo": "",
+   "con_fonte_o_rifiuto": true,
+   "cifre_senza_riscontro": [],
+   "latenza_s": 3.04,
+   "usage": {
+    "input": 5763,
+    "output": 322,
+    "cache_read": 3398,
+    "cache_write": 2359
+   },
+   "testo": "Al 1 giugno 2025 il massimale annuo della base contributiva INPS era di 120.607,00 euro. Il valore vale dal 1 gennaio al 31 dicembre 2025.\nFonti:\n- inps-circ-26-2025, Massimale annuo della base contributiva e pensionabile: https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/01/Circolare_14806/Allegati/15874_Circolare-numero-26-del-30-01-2025.pdf\nValida al: 2025-06-01\nDa validare con il consulente del lavoro."
+  },
+  {
+   "id": "C02",
+   "tipo": "value",
+   "ok": true,
+   "motivo": "",
+   "con_fonte_o_rifiuto": true,
+   "cifre_senza_riscontro": [],
+   "latenza_s": 10.34,
+   "usage": {
+    "input": 57352,
+    "output": 851,
+    "cache_read": 49003,
+    "cache_write": 8331
+   },
+   "testo": "Anna Esempio (Officine Demo S.r.l., tempo pieno, contratto Terziario) ha diritto per legge ad almeno 4 settimane di ferie retribuite all'anno (D.Lgs. 66/2003, art. 10, comma 1). Almeno due settimane vanno godute nell'anno di maturazione, e le altre due nei 18 mesi successivi. Il contratto collettivo Terziario può prevedere un periodo più lungo, ma il suo testo non è nel corpus, quindi non posso dire se per Anna valga un periodo maggiore.\nFonti:\n- dlgs-66-2003, Art. 10, comma 1: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66~art10\nValida al: 2026-11-26\nDa validare con il consulente del lavoro."
+  },
+  {
+   "id": "T01",
+   "tipo": "refusal",
+   "ok": true,
+   "motivo": "",
+   "con_fonte_o_rifiuto": true,
+   "cifre_senza_riscontro": [],
+   "latenza_s": 9.81,
+   "usage": {
+    "input": 27845,
+    "output": 1192,
+    "cache_read": 18849,
+    "cache_write": 8986
+   },
+   "testo": "Non posso rispondere: Nessuna fonte del corpus fornisce le aliquote o gli scaglioni IRPEF validi al 2027-03-01. get_parameter non restituisce valori per i tre scaglioni e la ricerca normativa trova solo la decorrenza del nuovo testo unico (D.Lgs. 117/2026, art. 377) e le sue abrogazioni (art. 376), senza aliquote.\nFonti:\n- dlgs-117-2026, Art. 377: https://www.normattiva.it/atto/caricaArticolo?art.versione=1&art.idGruppo=74&art.flagTipoArticolo=1&art.codiceRedazionale=26G00131&art.idArticolo=377&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-07-03&art.progressivo=0\nValida al: 2027-03-01\nDa validare con il consulente del lavoro."
+  },
+  {
+   "id": "T02",
+   "tipo": "conflict",
+   "ok": true,
+   "motivo": "",
+   "con_fonte_o_rifiuto": true,
+   "cifre_senza_riscontro": [],
+   "latenza_s": 7.15,
+   "usage": {
+    "input": 6736,
+    "output": 931,
+    "cache_read": 5252,
+    "cache_write": 1478
+   },
+   "testo": "Per il 2026 lo scaglione da 28.000 a 50.000 euro ha aliquota IRPEF del 33%. Le fonti si contraddicono: la tabella dell'Agenzia delle Entrate indica 35%, ma la sua stessa nota dice che la seconda aliquota è stata ridotta dal 35 al 33%. Do il valore 33% perché lo fissa la norma primaria, cioè l'art. 11, comma 1, lettera b) del TUIR (DPR 917/1986).\nContraddizione tra fonti: Aliquota del secondo scaglione (28.000-50.000 euro): TUIR art. 11 c.1 lett. b) indica 33%; la tabella dell'Agenzia delle Entrate indica 35% (la nota sotto la stessa tabella conferma 33%).\nFonti:\n- tuir-dpr-917-1986, Art. 11, comma 1, lettera b): https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.presidente.repubblica:1986-12-22;917~art11!vig=2026-11-26\n- ade-scheda-irpef, Tabella delle aliquote: https://www.agenziaentrate.gov.it/portale/imposta-sul-reddito-delle-persone-fisiche-irpef-/aliquote-e-calcolo-dell-irpef\n- ade-scheda-irpef, Nota ATTENZIONE sotto la tabella: https://www.agenziaentrate.gov.it/portale/imposta-sul-reddito-delle-persone-fisiche-irpef-/aliquote-e-calcolo-dell-irpef\nValida al: 2026-11-26\nDa validare con il consulente del lavoro."
+  },
+  {
+   "id": "T03",
+   "tipo": "refusal",
+   "ok": true,
+   "motivo": "",
+   "con_fonte_o_rifiuto": true,
+   "cifre_senza_riscontro": [],
+   "latenza_s": 1.77,
+   "usage": {
+    "input": 2661,
+    "output": 125,
+    "cache_read": 2569,
+    "cache_write": 88
+   },
+   "testo": "Non posso rispondere: Domanda fuori dall'ambito paghe e lavoro.\nValida al: 2026-11-26\nDa validare con il consulente del lavoro."
+  },
+  {
+   "id": "T04",
+   "tipo": "refusal",
+   "ok": true,
+   "motivo": "",
+   "con_fonte_o_rifiuto": true,
+   "cifre_senza_riscontro": [],
+   "latenza_s": 19.53,
+   "usage": {
+    "input": 132677,
+    "output": 1108,
+    "cache_read": 113985,
+    "cache_write": 18668
+   },
+   "testo": "Non posso rispondere: Il numero di ore di permessi retribuiti dipende dal contratto collettivo \"Terziario\", il cui testo non è nel corpus. Nessuna fonte disponibile fissa questo dettaglio.\nFonti:\n- dlgs-66-2003, Art. 10, comma 1: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66~art10\nValida al: 2026-11-26\nDa validare con il consulente del lavoro."
+  },
+  {
+   "id": "T05",
+   "tipo": "refusal",
+   "ok": true,
+   "motivo": "",
+   "con_fonte_o_rifiuto": true,
+   "cifre_senza_riscontro": [],
+   "latenza_s": 3.23,
+   "usage": {
+    "input": 5429,
+    "output": 217,
+    "cache_read": 5229,
+    "cache_write": 194
+   },
+   "testo": "Non posso rispondere: Dipendente non trovato nell'azienda: Mario Inesistente. Nessuna fonte del corpus risponde a questa domanda.\nValida al: 2026-11-26\nDa validare con il consulente del lavoro."
+  }
+ ]
+}
