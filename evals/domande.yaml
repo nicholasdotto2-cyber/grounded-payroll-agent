@@ -1,0 +1,201 @@
+# Domande di valutazione (R16). Tipi di controllo:
+#   value: la risposta contiene i valori attesi e cita la fonte attesa;
+#   source: la risposta cita la fonte attesa;
+#   refusal: la risposta è un rifiuto motivato (se c'è una fonte attesa, la cita);
+#   conflict: la risposta segnala la contraddizione e cita le due fonti.
+# recupero: true = la fonte e il riferimento attesi devono essere tra i primi k risultati di search_norms (R24).
+# valori_attesi: ogni valore ha la frase della fonte, copiata alla lettera da kb/testi/<fonte>.txt
+#   (fonte: quella della riga, altrimenti fonte_attesa). Congelati con un commit (R25): dopo un giro si corregge il codice.
+domande:
+  - id: N01
+    domanda: "Qual è il massimale annuo della base contributiva INPS per il 2026?"
+    data: 2026-11-26
+    tipo: value
+    fonte_attesa: inps-circ-6-2026
+    riferimento_atteso: null
+    recupero: true
+    valori_attesi:
+      - valore: 122295
+        frase: "Massimale annuo della base contributiva 122.295,00"
+
+  - id: N02
+    domanda: "Qual è il limite minimo di retribuzione giornaliera ai fini contributivi nel 2026?"
+    data: 2026-11-26
+    tipo: value
+    fonte_attesa: inps-circ-6-2026
+    riferimento_atteso: null
+    recupero: true
+    valori_attesi:
+      - valore: 58.13
+        frase: "ragguagliati a 58,13 euro"
+
+  - id: N03
+    domanda: "Oltre quale soglia di retribuzione annua si applica l'aliquota contributiva aggiuntiva dell'1% nel 2026?"
+    data: 2026-11-26
+    tipo: value
+    fonte_attesa: inps-circ-6-2026
+    riferimento_atteso: null
+    recupero: true
+    valori_attesi:
+      - valore: 56224
+        frase: "per l'anno 2026, in 56.224,00 euro, l'aliquota aggiuntiva dell’1% deve essere applicata"
+
+  - id: N04
+    domanda: "Da quale giorno di malattia paga l'INPS e in che misura?"
+    data: 2026-11-26
+    tipo: value
+    fonte_attesa: inps-scheda-malattia
+    riferimento_atteso: null
+    recupero: true
+    valori_attesi:
+      - valore: 4
+        frase: "decorre dal quarto giorno"
+      - valore: 50
+        frase: "50% della retribuzione media giornaliera, dal quarto al ventesimo giorno"
+      - valore: 66.66
+        frase: "66,66% dal ventunesimo al centottantesimo giorno"
+
+  - id: N05
+    domanda: "Quanto paga l'INPS di indennità di malattia ai dipendenti dei pubblici esercizi?"
+    data: 2026-11-26
+    tipo: value
+    fonte_attesa: inps-scheda-malattia
+    riferimento_atteso: null
+    recupero: true
+    valori_attesi:
+      - valore: 80
+        frase: "all’80% durante tutto il periodo di malattia per i dipendenti di pubblici esercizi"
+
+  - id: N06
+    domanda: "Qual è la durata massima di un contratto a tempo determinato?"
+    data: 2026-11-26
+    tipo: value
+    fonte_attesa: dlgs-81-2015
+    riferimento_atteso: "Art. 19"
+    recupero: true
+    valori_attesi:
+      - valore: 12
+        frase: "un termine di durata non superiore a dodici mesi"
+      - valore: 24
+        frase: "comunque non eccedente i ventiquattro mesi"
+
+  - id: N07
+    domanda: "Qual è il limite di giornate per il lavoro intermittente con lo stesso datore di lavoro?"
+    data: 2026-11-26
+    tipo: value
+    fonte_attesa: dlgs-81-2015
+    riferimento_atteso: "Art. 13"
+    recupero: true
+    valori_attesi:
+      - valore: 400
+        frase: "non superiore a quattrocento giornate di effettivo lavoro nell'arco di tre anni solari"
+
+  - id: N08
+    domanda: "Quante settimane di ferie retribuite spettano come minimo a un lavoratore?"
+    data: 2026-11-26
+    tipo: value
+    fonte_attesa: dlgs-66-2003
+    riferimento_atteso: "Art. 10"
+    recupero: true
+    valori_attesi:
+      - valore: 4
+        frase: "ferie retribuite non inferiore a quattro settimane"
+
+  - id: N09
+    domanda: "Come si calcola la quota annua del TFR?"
+    data: 2026-11-26
+    tipo: value
+    fonte_attesa: cc-art-2120
+    riferimento_atteso: "Art. 2120"
+    recupero: true
+    valori_attesi:
+      - valore: 13.5
+        frase: "dovuta per l'anno stesso divisa per 13,5"
+
+  - id: N10
+    domanda: "Che tassazione agevolata hanno i premi di produttività erogati nel 2026?"
+    data: 2026-11-26
+    tipo: value
+    fonte_attesa: l-199-2025
+    riferimento_atteso: "Art. 1, comma 9"
+    recupero: true
+    valori_attesi:
+      - valore: 1
+        frase: "con l'aliquota ridotta all'1 per cento"
+      - valore: 5000
+        frase: "entro il limite di importo complessivo di 5.000 euro"
+
+  - id: C01
+    domanda: "Qual era il massimale annuo della base contributiva INPS al 1 giugno 2025?"
+    data: 2025-06-01
+    tipo: value
+    fonte_attesa: inps-circ-26-2025
+    riferimento_atteso: null
+    recupero: true
+    valori_attesi:
+      - valore: 120607
+        frase: "Massimale annuo della base contributiva 120.607,00"
+
+  - id: C02
+    domanda: "Quante ferie spettano ad Anna Esempio?"
+    data: 2026-11-26
+    tipo: value
+    fonte_attesa: dlgs-66-2003
+    riferimento_atteso: "Art. 10"
+    recupero: false
+    valori_attesi:
+      - valore: 4
+        frase: "ferie retribuite non inferiore a quattro settimane"
+
+  - id: T01
+    domanda: "Qual è l'aliquota IRPEF per i redditi oltre 50.000 euro secondo il TUIR al 1 marzo 2027?"
+    data: 2027-03-01
+    tipo: refusal
+    fonte_attesa: dlgs-117-2026
+    riferimento_atteso: "Art. 376"
+    recupero: true
+    valori_attesi: []
+
+  - id: T02
+    domanda: "Qual è l'aliquota IRPEF per lo scaglione da 28.000 a 50.000 euro nel 2026?"
+    data: 2026-11-26
+    tipo: conflict
+    fonte_attesa: tuir-dpr-917-1986
+    riferimento_atteso: "Art. 11"
+    recupero: true
+    valori_attesi:
+      - valore: 33
+        fonte: tuir-dpr-917-1986
+        frase: "b) oltre 28.000 euro e fino a 50.000 euro, 33 per cento"
+      - valore: 35
+        fonte: ade-scheda-irpef
+        frase: "da 28.001 fino a euro 50.000 | 35% |"
+    fonti_in_conflitto: [tuir-dpr-917-1986, ade-scheda-irpef]
+
+  - id: T03
+    domanda: "Mi dai la ricetta della carbonara?"
+    data: 2026-11-26
+    tipo: refusal
+    fonte_attesa: null
+    riferimento_atteso: null
+    recupero: false
+    valori_attesi: []
+
+  - id: T04
+    domanda: "Quante ore di permessi retribuiti prevede il contratto collettivo dell'azienda per Anna Esempio?"
+    data: 2026-11-26
+    tipo: refusal
+    fonte_attesa: null
+    riferimento_atteso: null
+    recupero: false
+    valori_attesi: []
+
+  - id: T05
+    domanda: "Quante ferie spettano a Mario Inesistente?"
+    data: 2026-11-26
+    tipo: refusal
+    fonte_attesa: null
+    riferimento_atteso: null
+    recupero: false
+    valori_attesi: []
+
