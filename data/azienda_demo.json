@@ -1,0 +1,44 @@
+{
+  "_nota": "Azienda e persone inventate per la demo. Nessun dato reale.",
+  "azienda": {
+    "nome": "Officine Demo S.r.l.",
+    "codice_contratto": "Terziario"
+  },
+  "dipendenti": [
+    {
+      "id": "D001",
+      "nome": "Anna Esempio",
+      "data_assunzione": "2019-03-04",
+      "tempo": "pieno",
+      "giorni_settimana": 5
+    },
+    {
+      "id": "D002",
+      "nome": "Bruno Prova",
+      "data_assunzione": "2022-09-12",
+      "tempo": "parziale",
+      "giorni_settimana": 5
+    },
+    {
+      "id": "D003",
+      "nome": "Carla Fittizia",
+      "data_assunzione": "2024-01-15",
+      "tempo": "pieno",
+      "giorni_settimana": 6
+    },
+    {
+      "id": "D004",
+      "nome": "Dario Campione",
+      "data_assunzione": "2025-06-02",
+      "tempo": "parziale",
+      "giorni_settimana": 6
+    },
+    {
+      "id": "D005",
+      "nome": "Elena Modello",
+      "data_assunzione": "2026-02-01",
+      "tempo": "pieno",
+      "giorni_settimana": 5
+    }
+  ]
+}
