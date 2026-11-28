@@ -1,0 +1,105 @@
+# Fonti ufficiali della knowledge base (R1). Le date si scrivono a mano, dopo aver letto la fonte.
+# Normattiva: testi con licenza CC BY 4.0. Fonte: www.normattiva.it.
+fonti:
+  - id: inps-circ-6-2026
+    titolo: "Circolare INPS n. 6 del 30/01/2026: limiti di retribuzione e massimale contributivo per il 2026"
+    tipo: circolare
+    formato: pdf
+    url: https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/01/Circolare_15151/Allegati/16546_Circolare-numero-6-del-30-01-2026.pdf
+    valido_dal: 2026-01-01
+    valido_al: 2026-12-31
+
+  - id: inps-circ-26-2025
+    titolo: "Circolare INPS n. 26 del 30/01/2025: limiti di retribuzione e massimale contributivo per il 2025"
+    tipo: circolare
+    formato: pdf
+    url: https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/01/Circolare_14806/Allegati/15874_Circolare-numero-26-del-30-01-2025.pdf
+    valido_dal: 2025-01-01
+    valido_al: 2025-12-31
+
+  - id: inps-scheda-malattia
+    titolo: "Scheda INPS: indennità di malattia e visite mediche di controllo"
+    tipo: scheda
+    formato: html
+    selettore: div.col-lg-8
+    url: https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.indennit--di-malattia-e-visite-mediche-di-controllo.html
+    valido_dal: 2026-09-21
+
+  - id: dlgs-81-2015
+    titolo: "D.Lgs. 15 giugno 2015, n. 81 (artt. 13 e 19)"
+    tipo: legge
+    formato: normattiva
+    url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-06-15;81
+    # Art. 13 in vigore dal 25/6/2015, art. 19 nel testo attuale dal 28/6/2026: vale la data più recente.
+    valido_dal: 2026-06-28
+    articoli:
+      - etichetta: Art. 13
+        url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-06-15;81~art13
+      - etichetta: Art. 19
+        url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-06-15;81~art19
+
+  - id: dlgs-66-2003
+    titolo: "D.Lgs. 8 aprile 2003, n. 66 (art. 10)"
+    tipo: legge
+    formato: normattiva
+    url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66
+    valido_dal: 2004-09-01
+    articoli:
+      - etichetta: Art. 10
+        url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66~art10
+
+  - id: cc-art-2120
+    titolo: "Codice civile, art. 2120 (trattamento di fine rapporto)"
+    tipo: legge
+    formato: normattiva
+    url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2
+    valido_dal: 1991-04-11
+    articoli:
+      - etichetta: Art. 2120
+        url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2120
+
+  - id: l-199-2025
+    titolo: "Legge 30 dicembre 2025, n. 199 (art. 1, comma 9: premi di produttività 2026 e 2027)"
+    tipo: legge
+    formato: normattiva
+    url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199
+    valido_dal: 2026-01-01
+    valido_al: 2026-12-31
+    articoli:
+      - etichetta: Art. 1, comma 9
+        url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199~art1!vig=2026-11-26
+        commi: [9]
+
+  - id: tuir-dpr-917-1986
+    titolo: "TUIR, D.P.R. 22 dicembre 1986, n. 917 (art. 11: aliquote IRPEF), testo in vigore nel 2026"
+    tipo: legge
+    formato: normattiva
+    url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.presidente.repubblica:1986-12-22;917
+    valido_dal: 2026-01-01
+    valido_al: 2026-12-31
+    articoli:
+      - etichetta: Art. 11
+        url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.presidente.repubblica:1986-12-22;917~art11!vig=2026-11-26
+
+  - id: ade-scheda-irpef
+    titolo: "Agenzia delle Entrate: aliquote e calcolo dell'IRPEF"
+    tipo: scheda
+    formato: html
+    selettore: div.journal-content-article
+    url: https://www.agenziaentrate.gov.it/portale/imposta-sul-reddito-delle-persone-fisiche-irpef-/aliquote-e-calcolo-dell-irpef
+    # La scheda descrive le aliquote del 2026 e non ha una data di fine: vale fino al 31/12/2026, come il TUIR.
+    valido_dal: 2026-01-13
+    valido_al: 2026-12-31
+
+  - id: dlgs-117-2026
+    titolo: "D.Lgs. 19 giugno 2026, n. 117, testo unico delle imposte sui redditi (artt. 376 e 377: abrogazioni e decorrenza)"
+    tipo: legge
+    formato: normattiva
+    url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117
+    warmup_url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117
+    valido_dal: 2027-01-01
+    articoli:
+      - etichetta: Art. 376
+        url: https://www.normattiva.it/atto/caricaArticolo?art.versione=1&art.idGruppo=74&art.flagTipoArticolo=1&art.codiceRedazionale=26G00131&art.idArticolo=376&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-07-03&art.progressivo=0
+      - etichetta: Art. 377
+        url: https://www.normattiva.it/atto/caricaArticolo?art.versione=1&art.idGruppo=74&art.flagTipoArticolo=1&art.codiceRedazionale=26G00131&art.idArticolo=377&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-07-03&art.progressivo=0
