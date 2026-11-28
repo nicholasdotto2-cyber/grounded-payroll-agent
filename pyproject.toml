@@ -1,0 +1,60 @@
+[project]
+name = "grounded-payroll-agent"
+version = "0.1.0"
+description = "Chatbot su paghe e lavoro con fonti ufficiali datate. Non è consulenza legale."
+authors = [
+    { name = "Nicholas Dotto", email = "279839795+nicholasdotto2-cyber@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["rag", "mcp", "langchain", "qdrant", "llm-evaluation", "payroll", "italy"]
+classifiers = [
+    "Programming Language :: Python :: 3.12",
+    "Natural Language :: Italian",
+    "Intended Audience :: Developers",
+]
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "fastmcp>=4.2.6",
+    "httpx>=0.28.1",
+    "langchain-anthropic>=1.7.13",
+    "langchain[mcp]>=1.5.2",
+    "mcp>=2.3",
+    "pypdf>=7.1.1",
+    "pyyaml>=6.0.4",
+    "qdrant-client[fastembed]>=1.20.0",
+    "tenacity>=9.2.1",
+]
+
+[project.urls]
+Repository = "https://github.com/nicholasdotto2-cyber/grounded-payroll-agent"
+Issues = "https://github.com/nicholasdotto2-cyber/grounded-payroll-agent/issues"
+
+[project.scripts]
+grounded-payroll-agent = "grounded_payroll_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.12.15,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "retrieval: scarica o usa il modello di embedding (rete al primo avvio)",
+    "live: chiama l'API Anthropic (serve ANTHROPIC_API_KEY)",
+]
+filterwarnings = [
+    "ignore::langchain_core._api.LangChainBetaWarning",
+    "ignore::bs4.XMLParsedAsHTMLWarning",
+]
+
+[tool.ruff]
+line-length = 110

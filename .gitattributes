@@ -1,0 +1,4 @@
+# Fine riga LF nel repository: il PC è Windows, la CI è Linux
+* text=auto eol=lf
+*.png binary
+*.pdf binary

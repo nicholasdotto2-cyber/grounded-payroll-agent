@@ -1,0 +1,107 @@
+# ==== Progetto grounded-payroll-agent ====
+
+# Segreti: le variabili vanno in .env.example, senza valori
+.env.*
+!.env.example
+
+# File personali di Claude Code
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Indice Qdrant locale: si ricostruisce da kb/testi/ con grounded-payroll-agent ingest
+.qdrant/
+
+# Sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ==== Dal template ufficiale GitHub Python.gitignore (CC0) ====
+# https://github.com/github/gitignore/blob/main/Python.gitignore
+# Tolte le sezioni di strumenti che questo progetto non usa (Django, Flask, Celery, Redis, Conda...)
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+*.lcov
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Logs
+*.log
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PEP 582
+__pypackages__/
+
+# Environments
+.env
+.envrc
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Ruff
+.ruff_cache/
+
+# PyPI configuration file
+.pypirc
+
+# File locali degli strumenti di sviluppo
+.codex/
+AGENTS.md
