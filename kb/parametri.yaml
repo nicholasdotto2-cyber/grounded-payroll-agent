@@ -1,0 +1,206 @@
+# Parametri numerici del corpus (R6). Ogni valore ha la frase della fonte, copiata alla lettera da kb/testi/<fonte>.txt.
+# Lo stesso nome può avere più righe: get_parameter le restituisce tutte e segnala il conflitto se i valori sono diversi.
+parametri:
+  - nome: massimale_contributivo_annuo
+    valore: 122295
+    unita: euro
+    valido_dal: 2026-01-01
+    valido_al: 2026-12-31
+    fonte: inps-circ-6-2026
+    riferimento: "Massimale annuo della base contributiva e pensionabile"
+    frase: "Massimale annuo della base contributiva 122.295,00"
+
+  - nome: massimale_contributivo_annuo
+    valore: 120607
+    unita: euro
+    valido_dal: 2025-01-01
+    valido_al: 2025-12-31
+    fonte: inps-circ-26-2025
+    riferimento: "Massimale annuo della base contributiva e pensionabile"
+    frase: "Massimale annuo della base contributiva 120.607,00"
+
+  - nome: minimale_retribuzione_giornaliera
+    valore: 58.13
+    unita: euro
+    valido_dal: 2026-01-01
+    valido_al: 2026-12-31
+    fonte: inps-circ-6-2026
+    riferimento: "Limite minimo di retribuzione giornaliera"
+    frase: "ragguagliati a 58,13 euro"
+
+  - nome: minimale_retribuzione_giornaliera
+    valore: 57.32
+    unita: euro
+    valido_dal: 2025-01-01
+    valido_al: 2025-12-31
+    fonte: inps-circ-26-2025
+    riferimento: "Limite minimo di retribuzione giornaliera"
+    frase: "ragguagliati a 57,32 euro"
+
+  - nome: soglia_aliquota_aggiuntiva_annua
+    valore: 56224
+    unita: euro
+    valido_dal: 2026-01-01
+    valido_al: 2026-12-31
+    fonte: inps-circ-6-2026
+    riferimento: "Quota di retribuzione soggetta all'aliquota aggiuntiva dell’1%"
+    frase: "per l'anno 2026, in 56.224,00 euro, l'aliquota aggiuntiva dell’1% deve essere applicata"
+
+  - nome: soglia_aliquota_aggiuntiva_annua
+    valore: 55448
+    unita: euro
+    valido_dal: 2025-01-01
+    valido_al: 2025-12-31
+    fonte: inps-circ-26-2025
+    riferimento: "Quota di retribuzione soggetta all'aliquota aggiuntiva dell’1%"
+    frase: "per l'anno 2025, in 55.448,00 euro, l'aliquota aggiuntiva dell’1% deve essere applicata"
+
+  - nome: aliquota_aggiuntiva_contributiva
+    valore: 1
+    unita: percento
+    valido_dal: 2026-01-01
+    valido_al: 2026-12-31
+    fonte: inps-circ-6-2026
+    riferimento: "Quota di retribuzione soggetta all'aliquota aggiuntiva dell’1%"
+    frase: "l'aliquota aggiuntiva dell’1% deve essere applicata sulla quota di retribuzione eccedente"
+
+  - nome: irpef_aliquota_primo_scaglione
+    valore: 23
+    unita: percento
+    valido_dal: 2026-01-01
+    valido_al: 2026-12-31
+    fonte: tuir-dpr-917-1986
+    riferimento: "Art. 11, comma 1, lettera a)"
+    frase: "a) fino a 28.000 euro, 23 per cento"
+
+  - nome: irpef_aliquota_secondo_scaglione
+    valore: 33
+    unita: percento
+    valido_dal: 2026-01-01
+    valido_al: 2026-12-31
+    fonte: tuir-dpr-917-1986
+    riferimento: "Art. 11, comma 1, lettera b)"
+    frase: "b) oltre 28.000 euro e fino a 50.000 euro, 33 per cento"
+
+  - nome: irpef_aliquota_secondo_scaglione
+    valore: 35
+    unita: percento
+    valido_dal: 2026-01-13
+    valido_al: 2026-12-31
+    fonte: ade-scheda-irpef
+    riferimento: "Tabella delle aliquote"
+    frase: "da 28.001 fino a euro 50.000 | 35% |"
+
+  - nome: irpef_aliquota_secondo_scaglione
+    valore: 33
+    unita: percento
+    valido_dal: 2026-01-13
+    valido_al: 2026-12-31
+    fonte: ade-scheda-irpef
+    riferimento: "Nota ATTENZIONE sotto la tabella"
+    frase: "ha ridotto la seconda aliquota dell’Irpef dal 35 al 33 per cento"
+
+  - nome: irpef_aliquota_terzo_scaglione
+    valore: 43
+    unita: percento
+    valido_dal: 2026-01-01
+    valido_al: 2026-12-31
+    fonte: tuir-dpr-917-1986
+    riferimento: "Art. 11, comma 1, lettera c)"
+    frase: "c) oltre 50.000 euro, 43 per cento"
+
+  - nome: premi_produttivita_limite_annuo
+    valore: 5000
+    unita: euro
+    valido_dal: 2026-01-01
+    valido_al: 2026-12-31
+    fonte: l-199-2025
+    riferimento: "Art. 1, comma 9"
+    frase: "entro il limite di importo complessivo di 5.000 euro"
+
+  - nome: premi_produttivita_aliquota_sostitutiva
+    valore: 1
+    unita: percento
+    valido_dal: 2026-01-01
+    valido_al: 2026-12-31
+    fonte: l-199-2025
+    riferimento: "Art. 1, comma 9"
+    frase: "con l'aliquota ridotta all'1 per cento"
+
+  - nome: contratto_termine_durata_massima_senza_condizioni
+    valore: 12
+    unita: mesi
+    valido_dal: 2026-06-28
+    fonte: dlgs-81-2015
+    riferimento: "Art. 19, comma 1"
+    frase: "un termine di durata non superiore a dodici mesi"
+    valore_scritto: dodici
+
+  - nome: contratto_termine_durata_massima_con_condizioni
+    valore: 24
+    unita: mesi
+    valido_dal: 2026-06-28
+    fonte: dlgs-81-2015
+    riferimento: "Art. 19, comma 1"
+    frase: "comunque non eccedente i ventiquattro mesi"
+    valore_scritto: ventiquattro
+
+  - nome: lavoro_intermittente_limite_giornate_in_tre_anni
+    valore: 400
+    unita: giornate
+    valido_dal: 2026-06-28
+    fonte: dlgs-81-2015
+    riferimento: "Art. 13, comma 3"
+    frase: "non superiore a quattrocento giornate di effettivo lavoro nell'arco di tre anni solari"
+    valore_scritto: quattrocento
+
+  - nome: ferie_minime_annue
+    valore: 4
+    unita: settimane
+    valido_dal: 2004-09-01
+    fonte: dlgs-66-2003
+    riferimento: "Art. 10, comma 1"
+    frase: "ferie retribuite non inferiore a quattro settimane"
+    valore_scritto: quattro
+
+  - nome: tfr_divisore_retribuzione_annua
+    valore: 13.5
+    unita: numero
+    valido_dal: 1991-04-11
+    fonte: cc-art-2120
+    riferimento: "Art. 2120, primo comma"
+    frase: "dovuta per l'anno stesso divisa per 13,5"
+
+  - nome: malattia_giorno_inizio_indennita_inps
+    valore: 4
+    unita: giorno
+    valido_dal: 2026-09-21
+    fonte: inps-scheda-malattia
+    riferimento: "Lavoratori dipendenti: durata della prestazione"
+    frase: "decorre dal quarto giorno"
+    valore_scritto: quarto
+
+  - nome: malattia_indennita_dal_4_al_20_giorno
+    valore: 50
+    unita: percento
+    valido_dal: 2026-09-21
+    fonte: inps-scheda-malattia
+    riferimento: "Lavoratori dipendenti: quanto spetta"
+    frase: "50% della retribuzione media giornaliera, dal quarto al ventesimo giorno"
+
+  - nome: malattia_indennita_dal_21_al_180_giorno
+    valore: 66.66
+    unita: percento
+    valido_dal: 2026-09-21
+    fonte: inps-scheda-malattia
+    riferimento: "Lavoratori dipendenti: quanto spetta"
+    frase: "66,66% dal ventunesimo al centottantesimo giorno"
+
+  - nome: malattia_indennita_pubblici_esercizi
+    valore: 80
+    unita: percento
+    valido_dal: 2026-09-21
+    fonte: inps-scheda-malattia
+    riferimento: "Lavoratori dipendenti: quanto spetta"
+    frase: "all’80% durante tutto il periodo di malattia per i dipendenti di pubblici esercizi"
+
